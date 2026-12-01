@@ -1,6 +1,15 @@
-let cislo = 4
-console.log(cislo)
-if (cislo > 0)
-    console.log("Cislo je kladne")
-let char = "A"
-let double = 3.14
+let cislo1 = Number(prompt("Zadejte první číslo"));
+let cislo2 = Number(prompt("Zadejte druhé číslo"));
+let operace = prompt("Zadejte +, -, * nebo /");
+if (operace == "+") {
+   console.log(cislo1 + cislo2);
+}
+if (operace == "-") {
+   console.log(cislo1 - cislo2);
+}
+if (operace == "*") {
+   console.log(cislo1 * cislo2);
+}
+if (operace == "/") {
+   console.log(cislo1 / cislo2);
+}
